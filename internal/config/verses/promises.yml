@@ -1,0 +1,295 @@
+
+- book: "Genesis"
+  book_short: "Gen"
+  chapter: 9
+  verse: 11
+  text: "And I will establish my covenant with you; neither shall all flesh be cut off any more by the waters of a flood; neither shall there any more be a flood to destroy the earth."
+  version: "KJV"
+- book: "Genesis"
+  book_short: "Gen"
+  chapter: 28
+  verse: 15
+  text: "And, behold, I am with thee, and will keep thee in all places whither thou goest, and will bring thee again into this land; for I will not leave thee, until I have done that which I have spoken to thee of."
+  version: "KJV"
+- book: "Exodus"
+  book_short: "Exod"
+  chapter: 14
+  verse: 14
+  text: "The LORD shall fight for you, and ye shall hold your peace."
+  version: "KJV"
+- book: "Exodus"
+  book_short: "Exod"
+  chapter: 33
+  verse: 14
+  text: "And he said, My presence shall go with thee, and I will give thee rest."
+  version: "KJV"
+- book: "Leviticus"
+  book_short: "Lev"
+  chapter: 26
+  verse: 12
+  text: "And I will walk among you, and will be your God, and ye shall be my people."
+  version: "KJV"
+- book: "Numbers"
+  book_short: "Num"
+  chapter: 6
+  verse: 27
+  text: "And they shall put my name upon the children of Israel; and I will bless them."
+  version: "KJV"
+- book: "Deuteronomy"
+  book_short: "Deut"
+  chapter: 31
+  verse: 8
+  text: "And the LORD, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed."
+  version: "KJV"
+- book: "Joshua"
+  book_short: "Josh"
+  chapter: 1
+  verse: 5
+  text: "There shall not any man be able to stand before thee all the days of thy life: as I was with Moses, so I will be with thee: I will not fail thee, nor forsake thee."
+  version: "KJV"
+- book: "1 Samuel"
+  book_short: "1 Sam"
+  chapter: 2
+  verse: 30
+  text: "Wherefore the LORD God of Israel saith, I said indeed that thy house, and the house of thy father, should walk before me for ever: but now the LORD saith, Be it far from me; for them that honour me I will honour, and they that despise me shall be lightly esteemed."
+  version: "KJV"
+- book: "2 Samuel"
+  book_short: "2 Sam"
+  chapter: 7
+  verse: 16
+  text: "And thine house and thy kingdom shall be established for ever before thee: thy throne shall be established for ever."
+  version: "KJV"
+- book: "1 Kings"
+  book_short: "1 Kgs"
+  chapter: 9
+  verse: 3
+  text: "And the LORD said unto him, I have heard thy prayer and thy supplication, that thou hast made before me: I have hallowed this house, which thou hast built, to put my name there for ever; and mine eyes and mine heart shall be there perpetually."
+  version: "KJV"
+- book: "2 Kings"
+  book_short: "2 Kgs"
+  chapter: 20
+  verse: 5
+  text: "Turn again, and tell Hezekiah the captain of my people, Thus saith the LORD, the God of David thy father, I have heard thy prayer, I have seen thy tears: behold, I will heal thee: on the third day thou shalt go up unto the house of the LORD."
+  version: "KJV"
+- book: "2 Chronicles"
+  book_short: "2 Chr"
+  chapter: 7
+  verse: 14
+  text: "If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land."
+  version: "KJV"
+- book: "Psalms"
+  book_short: "Ps"
+  chapter: 32
+  verse: 8
+  text: "I will instruct thee and teach thee in the way which thou shalt go: I will guide thee with mine eye."
+  version: "KJV"
+- book: "Psalms"
+  book_short: "Ps"
+  chapter: 91
+  verse: 15
+  text: "He shall call upon me, and I will answer him: I will be with him in trouble; I will deliver him, and honour him."
+  version: "KJV"
+- book: "Proverbs"
+  book_short: "Prov"
+  chapter: 3
+  verse: 6
+  text: "In all thy ways acknowledge him, and he shall direct thy paths."
+  version: "KJV"
+- book: "Isaiah"
+  book_short: "Isa"
+  chapter: 40
+  verse: 31
+  text: "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint."
+  version: "KJV"
+- book: "Isaiah"
+  book_short: "Isa"
+  chapter: 41
+  verse: 10
+  text: "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness."
+  version: "KJV"
+- book: "Jeremiah"
+  book_short: "Jer"
+  chapter: 29
+  verse: 11
+  text: "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end."
+  version: "KJV"
+- book: "Jeremiah"
+  book_short: "Jer"
+  chapter: 33
+  verse: 3
+  text: "Call unto me, and I will answer thee, and shew thee great and mighty things, which thou knowest not."
+  version: "KJV"
+- book: "Ezekiel"
+  book_short: "Ezek"
+  chapter: 36
+  verse: 26
+  text: "A new heart also will I give you, and a new spirit will I put within you: and I will take away the stony heart out of your flesh, and I will give you an heart of flesh."
+  version: "KJV"
+- book: "Hosea"
+  book_short: "Hos"
+  chapter: 14
+  verse: 4
+  text: "I will heal their backsliding, I will love them freely: for mine anger is turned away from him."
+  version: "KJV"
+- book: "Joel"
+  book_short: "Joel"
+  chapter: 2
+  verse: 32
+  text: "And it shall come to pass, that whosoever shall call on the name of the LORD shall be delivered: for in mount Zion and in Jerusalem shall be deliverance, as the LORD hath said, and in the remnant whom the LORD shall call."
+  version: "KJV"
+- book: "Amos"
+  book_short: "Amos"
+  chapter: 9
+  verse: 14
+  text: "And I will bring again the captivity of my people of Israel, and they shall build the waste cities, and inhabit them; and they shall plant vineyards, and drink the wine thereof; they shall also make gardens, and eat the fruit of them."
+  version: "KJV"
+- book: "Zephaniah"
+  book_short: "Zeph"
+  chapter: 3
+  verse: 17
+  text: "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing."
+  version: "KJV"
+- book: "Zechariah"
+  book_short: "Zech"
+  chapter: 1
+  verse: 3
+  text: "Therefore say thou unto them, Thus saith the LORD of hosts; Turn ye unto me, saith the LORD of hosts, and I will turn unto you, saith the LORD of hosts."
+  version: "KJV"
+- book: "Malachi"
+  book_short: "Mal"
+  chapter: 3
+  verse: 10
+  text: "Bring ye all the tithes into the storehouse, that there may be meat in mine house, and prove me now herewith, saith the LORD of hosts, if I will not open you the windows of heaven, and pour you out a blessing, that there shall not be room enough to receive it."
+  version: "KJV"
+- book: "Matthew"
+  book_short: "Matt"
+  chapter: 6
+  verse: 33
+  text: "But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you."
+  version: "KJV"
+- book: "Matthew"
+  book_short: "Matt"
+  chapter: 11
+  verse: 28
+  text: "Come unto me, all ye that labour and are heavy laden, and I will give you rest."
+  version: "KJV"
+- book: "Mark"
+  book_short: "Mark"
+  chapter: 16
+  verse: 16
+  text: "He that believeth and is baptized shall be saved; but he that believeth not shall be damned."
+  version: "KJV"
+- book: "Luke"
+  book_short: "Luke"
+  chapter: 11
+  verse: 9
+  text: "And I say unto you, Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you."
+  version: "KJV"
+- book: "John"
+  book_short: "John"
+  chapter: 3
+  verse: 16
+  text: "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."
+  version: "KJV"
+- book: "John"
+  book_short: "John"
+  chapter: 14
+  verse: 27
+  text: "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid."
+  version: "KJV"
+- book: "Acts"
+  book_short: "Acts"
+  chapter: 16
+  verse: 31
+  text: "And they said, Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house."
+  version: "KJV"
+- book: "Romans"
+  book_short: "Rom"
+  chapter: 8
+  verse: 28
+  text: "And we know that all things work together for good to them that love God, to them who are the called according to his purpose."
+  version: "KJV"
+- book: "Romans"
+  book_short: "Rom"
+  chapter: 10
+  verse: 9
+  text: "That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved."
+  version: "KJV"
+- book: "1 Corinthians"
+  book_short: "1 Cor"
+  chapter: 10
+  verse: 13
+  text: "There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it."
+  version: "KJV"
+- book: "2 Corinthians"
+  book_short: "2 Cor"
+  chapter: 12
+  verse: 9
+  text: "And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me."
+  version: "KJV"
+- book: "Philippians"
+  book_short: "Phil"
+  chapter: 4
+  verse: 19
+  text: "But my God shall supply all your need according to his riches in glory by Christ Jesus."
+  version: "KJV"
+- book: "1 Thessalonians"
+  book_short: "1 Thess"
+  chapter: 4
+  verse: 16
+  text: "For the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God: and the dead in Christ shall rise first:"
+  version: "KJV"
+- book: "2 Thessalonians"
+  book_short: "2 Thess"
+  chapter: 3
+  verse: 3
+  text: "But the Lord is faithful, who shall stablish you, and keep you from evil."
+  version: "KJV"
+- book: "Hebrews"
+  book_short: "Heb"
+  chapter: 13
+  verse: 5
+  text: "Let your conversation be without covetousness; and be content with such things as ye have: for he hath said, I will never leave thee, nor forsake thee."
+  version: "KJV"
+- book: "James"
+  book_short: "Jas"
+  chapter: 1
+  verse: 5
+  text: "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him."
+  version: "KJV"
+- book: "1 Peter"
+  book_short: "1 Pet"
+  chapter: 5
+  verse: 10
+  text: "But the God of all grace, who hath called us unto his eternal glory by Christ Jesus, after that ye have suffered a while, make you perfect, stablish, strengthen, settle you."
+  version: "KJV"
+- book: "2 Peter"
+  book_short: "2 Pet"
+  chapter: 3
+  verse: 13
+  text: "Nevertheless we, according to his promise, look for new heavens and a new earth, wherein dwelleth righteousness."
+  version: "KJV"
+- book: "1 John"
+  book_short: "1 John"
+  chapter: 1
+  verse: 9
+  text: "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness."
+  version: "KJV"
+- book: "1 John"
+  book_short: "1 John"
+  chapter: 2
+  verse: 25
+  text: "And this is the promise that he hath promised us, even eternal life."
+  version: "KJV"
+- book: "Revelation"
+  book_short: "Rev"
+  chapter: 3
+  verse: 20
+  text: "Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me."
+  version: "KJV"
+- book: "Revelation"
+  book_short: "Rev"
+  chapter: 21
+  verse: 4
+  text: "And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away."
+  version: "KJV"

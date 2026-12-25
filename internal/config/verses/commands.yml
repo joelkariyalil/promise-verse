@@ -1,0 +1,379 @@
+
+- book: "Genesis"
+  book_short: "Gen"
+  chapter: 1
+  verse: 28
+  text: "And God blessed them, and God said unto them, Be fruitful, and multiply, and replenish the earth, and subdue it: and have dominion over the fish of the sea, and over the fowl of the air, and over every living thing that moveth upon the earth."
+  version: "KJV"
+- book: "Exodus"
+  book_short: "Exod"
+  chapter: 20
+  verse: 3
+  text: "Thou shalt have no other gods before me."
+  version: "KJV"
+- book: "Exodus"
+  book_short: "Exod"
+  chapter: 20
+  verse: 8
+  text: "Remember the sabbath day, to keep it holy."
+  version: "KJV"
+- book: "Exodus"
+  book_short: "Exod"
+  chapter: 20
+  verse: 12
+  text: "Honour thy father and thy mother: that thy days may be long upon the land which the LORD thy God giveth thee."
+  version: "KJV"
+- book: "Leviticus"
+  book_short: "Lev"
+  chapter: 19
+  verse: 18
+  text: "Thou shalt not avenge, nor bear any grudge against the children of thy people, but thou shalt love thy neighbour as thyself: I am the LORD."
+  version: "KJV"
+- book: "Numbers"
+  book_short: "Num"
+  chapter: 15
+  verse: 40
+  text: "That ye may remember, and do all my commandments, and be holy unto your God."
+  version: "KJV"
+- book: "Deuteronomy"
+  book_short: "Deut"
+  chapter: 6
+  verse: 5
+  text: "And thou shalt love the LORD thy God with all thine heart, and with all thy soul, and with all thy might."
+  version: "KJV"
+- book: "Joshua"
+  book_short: "Josh"
+  chapter: 1
+  verse: 9
+  text: "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest."
+  version: "KJV"
+- book: "1 Samuel"
+  book_short: "1 Sam"
+  chapter: 12
+  verse: 24
+  text: "Only fear the LORD, and serve him in truth with all your heart: for consider how great things he hath done for you."
+  version: "KJV"
+- book: "1 Chronicles"
+  book_short: "1 Chr"
+  chapter: 16
+  verse: 11
+  text: "Seek the LORD and his strength, seek his face continually."
+  version: "KJV"
+- book: "2 Chronicles"
+  book_short: "2 Chr"
+  chapter: 20
+  verse: 15
+  text: "And he said, Hearken ye, all Judah, and ye inhabitants of Jerusalem, and thou king Jehoshaphat, Thus saith the LORD unto you, Be not afraid nor dismayed by reason of this great multitude; for the battle is not yours, but God's."
+  version: "KJV"
+- book: "Nehemiah"
+  book_short: "Neh"
+  chapter: 8
+  verse: 10
+  text: "Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the LORD is your strength."
+  version: "KJV"
+- book: "Job"
+  book_short: "Job"
+  chapter: 22
+  verse: 21
+  text: "Acquaint now thyself with him, and be at peace: thereby good shall come unto thee."
+  version: "KJV"
+- book: "Psalms"
+  book_short: "Ps"
+  chapter: 37
+  verse: 3
+  text: "Trust in the LORD, and do good; so shalt thou dwell in the land, and verily thou shalt be fed."
+  version: "KJV"
+- book: "Psalms"
+  book_short: "Ps"
+  chapter: 46
+  verse: 10
+  text: "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth."
+  version: "KJV"
+- book: "Psalms"
+  book_short: "Ps"
+  chapter: 100
+  verse: 4
+  text: "Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name."
+  version: "KJV"
+- book: "Proverbs"
+  book_short: "Prov"
+  chapter: 3
+  verse: 5
+  text: "Trust in the LORD with all thine heart; and lean not unto thine own understanding."
+  version: "KJV"
+- book: "Proverbs"
+  book_short: "Prov"
+  chapter: 4
+  verse: 23
+  text: "Keep thy heart with all diligence; for out of it are the issues of life."
+  version: "KJV"
+- book: "Ecclesiastes"
+  book_short: "Eccl"
+  chapter: 12
+  verse: 13
+  text: "Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man."
+  version: "KJV"
+- book: "Isaiah"
+  book_short: "Isa"
+  chapter: 1
+  verse: 17
+  text: "Learn to do well; seek judgment, relieve the oppressed, judge the fatherless, plead for the widow."
+  version: "KJV"
+- book: "Isaiah"
+  book_short: "Isa"
+  chapter: 55
+  verse: 6
+  text: "Seek ye the LORD while he may be found, call ye upon him while he is near:"
+  version: "KJV"
+- book: "Jeremiah"
+  book_short: "Jer"
+  chapter: 7
+  verse: 23
+  text: "But this thing commanded I them, saying, Obey my voice, and I will be your God, and ye shall be my people: and walk ye in all the ways that I have commanded you, that it may be well unto you."
+  version: "KJV"
+- book: "Lamentations"
+  book_short: "Lam"
+  chapter: 3
+  verse: 40
+  text: "Let us search and try our ways, and turn again to the LORD."
+  version: "KJV"
+- book: "Ezekiel"
+  book_short: "Ezek"
+  chapter: 18
+  verse: 32
+  text: "For I have no pleasure in the death of him that dieth, saith the Lord GOD: wherefore turn yourselves, and live ye."
+  version: "KJV"
+- book: "Hosea"
+  book_short: "Hos"
+  chapter: 12
+  verse: 6
+  text: "Therefore turn thou to thy God: keep mercy and judgment, and wait on thy God continually."
+  version: "KJV"
+- book: "Joel"
+  book_short: "Joel"
+  chapter: 2
+  verse: 13
+  text: "And rend your heart, and not your garments, and turn unto the LORD your God: for he is gracious and merciful, slow to anger, and of great kindness, and repenteth him of the evil."
+  version: "KJV"
+- book: "Amos"
+  book_short: "Amos"
+  chapter: 5
+  verse: 24
+  text: "But let judgment run down as waters, and righteousness as a mighty stream."
+  version: "KJV"
+- book: "Micah"
+  book_short: "Mic"
+  chapter: 6
+  verse: 8
+  text: "He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?"
+  version: "KJV"
+- book: "Zephaniah"
+  book_short: "Zeph"
+  chapter: 2
+  verse: 3
+  text: "Seek ye the LORD, all ye meek of the earth, which have wrought his judgment; seek righteousness, seek meekness: it may be ye shall be hid in the day of the LORD's anger."
+  version: "KJV"
+- book: "Haggai"
+  book_short: "Hag"
+  chapter: 1
+  verse: 8
+  text: "Go up to the mountain, and bring wood, and build the house; and I will take pleasure in it, and I will be glorified, saith the LORD."
+  version: "KJV"
+- book: "Zechariah"
+  book_short: "Zech"
+  chapter: 7
+  verse: 9
+  text: "Thus speaketh the LORD of hosts, saying, Execute true judgment, and shew mercy and compassions every man to his brother:"
+  version: "KJV"
+- book: "Malachi"
+  book_short: "Mal"
+  chapter: 4
+  verse: 4
+  text: "Remember ye the law of Moses my servant, which I commanded unto him in Horeb for all Israel, with the statutes and judgments."
+  version: "KJV"
+- book: "Matthew"
+  book_short: "Matt"
+  chapter: 5
+  verse: 44
+  text: "But I say unto you, Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you;"
+  version: "KJV"
+- book: "Matthew"
+  book_short: "Matt"
+  chapter: 22
+  verse: 39
+  text: "And the second is like unto it, Thou shalt love thy neighbour as thyself."
+  version: "KJV"
+- book: "Matthew"
+  book_short: "Matt"
+  chapter: 28
+  verse: 19
+  text: "Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:"
+  version: "KJV"
+- book: "Mark"
+  book_short: "Mark"
+  chapter: 12
+  verse: 30
+  text: "And thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind, and with all thy strength: this is the first commandment."
+  version: "KJV"
+- book: "Luke"
+  book_short: "Luke"
+  chapter: 6
+  verse: 31
+  text: "And as ye would that men should do to you, do ye also to them likewise."
+  version: "KJV"
+- book: "John"
+  book_short: "John"
+  chapter: 13
+  verse: 34
+  text: "A new commandment I give unto you, That ye love one another; as I have loved you, that ye also love one another."
+  version: "KJV"
+- book: "Acts"
+  book_short: "Acts"
+  chapter: 2
+  verse: 38
+  text: "Then Peter said unto them, Repent, and be baptized every one of you in the name of Jesus Christ for the remission of sins, and ye shall receive the gift of the Holy Ghost."
+  version: "KJV"
+- book: "Romans"
+  book_short: "Rom"
+  chapter: 12
+  verse: 2
+  text: "And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God."
+  version: "KJV"
+- book: "1 Corinthians"
+  book_short: "1 Cor"
+  chapter: 16
+  verse: 14
+  text: "Let all your things be done with charity."
+  version: "KJV"
+- book: "2 Corinthians"
+  book_short: "2 Cor"
+  chapter: 13
+  verse: 11
+  text: "Finally, brethren, farewell. Be perfect, be of good comfort, be of one mind, live in peace; and the God of love and peace shall be with you."
+  version: "KJV"
+- book: "Galatians"
+  book_short: "Gal"
+  chapter: 6
+  verse: 2
+  text: "Bear ye one another's burdens, and so fulfil the law of Christ."
+  version: "KJV"
+- book: "Ephesians"
+  book_short: "Eph"
+  chapter: 4
+  verse: 32
+  text: "And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ's sake hath forgiven you."
+  version: "KJV"
+- book: "Philippians"
+  book_short: "Phil"
+  chapter: 4
+  verse: 6
+  text: "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God."
+  version: "KJV"
+- book: "Colossians"
+  book_short: "Col"
+  chapter: 3
+  verse: 23
+  text: "And whatsoever ye do, do it heartily, as to the Lord, and not unto men;"
+  version: "KJV"
+- book: "1 Thessalonians"
+  book_short: "1 Thess"
+  chapter: 5
+  verse: 16
+  text: "Rejoice evermore."
+  version: "KJV"
+- book: "1 Thessalonians"
+  book_short: "1 Thess"
+  chapter: 5
+  verse: 17
+  text: "Pray without ceasing."
+  version: "KJV"
+- book: "1 Thessalonians"
+  book_short: "1 Thess"
+  chapter: 5
+  verse: 18
+  text: "In every thing give thanks: for this is the will of God in Christ Jesus concerning you."
+  version: "KJV"
+- book: "2 Thessalonians"
+  book_short: "2 Thess"
+  chapter: 3
+  verse: 13
+  text: "But ye, brethren, be not weary in well doing."
+  version: "KJV"
+- book: "1 Timothy"
+  book_short: "1 Tim"
+  chapter: 4
+  verse: 12
+  text: "Let no man despise thy youth; but be thou an example of the believers, in word, in conversation, in charity, in spirit, in faith, in purity."
+  version: "KJV"
+- book: "2 Timothy"
+  book_short: "2 Tim"
+  chapter: 2
+  verse: 15
+  text: "Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth."
+  version: "KJV"
+- book: "Titus"
+  book_short: "Titus"
+  chapter: 3
+  verse: 1
+  text: "Put them in mind to be subject to principalities and powers, to obey magistrates, to be ready to every good work,"
+  version: "KJV"
+- book: "Philemon"
+  book_short: "Philem"
+  chapter: 1
+  verse: 17
+  text: "If thou count me therefore a partner, receive him as myself."
+  version: "KJV"
+- book: "Hebrews"
+  book_short: "Heb"
+  chapter: 13
+  verse: 16
+  text: "But to do good and to communicate forget not: for with such sacrifices God is well pleased."
+  version: "KJV"
+- book: "James"
+  book_short: "Jas"
+  chapter: 1
+  verse: 22
+  text: "But be ye doers of the word, and not hearers only, deceiving your own selves."
+  version: "KJV"
+- book: "1 Peter"
+  book_short: "1 Pet"
+  chapter: 5
+  verse: 7
+  text: "Casting all your care upon him; for he careth for you."
+  version: "KJV"
+- book: "2 Peter"
+  book_short: "2 Pet"
+  chapter: 3
+  verse: 18
+  text: "But grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ. To him be glory both now and for ever. Amen."
+  version: "KJV"
+- book: "1 John"
+  book_short: "1 John"
+  chapter: 4
+  verse: 7
+  text: "Beloved, let us love one another: for love is of God; and every one that loveth is born of God, and knoweth God."
+  version: "KJV"
+- book: "2 John"
+  book_short: "2 John"
+  chapter: 1
+  verse: 6
+  text: "And this is love, that we walk after his commandments. This is the commandment, That, as ye have heard from the beginning, ye should walk in it."
+  version: "KJV"
+- book: "3 John"
+  book_short: "3 John"
+  chapter: 1
+  verse: 11
+  text: "Beloved, follow not that which is evil, but that which is good. He that doeth good is of God: but he that doeth evil hath not seen God."
+  version: "KJV"
+- book: "Jude"
+  book_short: "Jude"
+  chapter: 1
+  verse: 21
+  text: "Keep yourselves in the love of God, looking for the mercy of our Lord Jesus Christ unto eternal life."
+  version: "KJV"
+- book: "Revelation"
+  book_short: "Rev"
+  chapter: 2
+  verse: 10
+  text: "Fear none of those things which thou shalt suffer: behold, the devil shall cast some of you into prison, that ye may be tried; and ye shall have tribulation ten days: be thou faithful unto death, and I will give thee a crown of life."
+  version: "KJV"
