@@ -1,0 +1,164 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Promise Verse
+
+Parameters:
+  TABLENAME:
+    Type: String
+    Description: DynamoDB table name
+    Default: promise-verse-table
+  ENV:
+    Type: String
+    Description: Environment
+    Default: local
+  GoogleClientId:
+    Type: String
+    Description: Google OAuth client ID
+  DomainPrefix:
+    Type: String
+    Description: Unique prefix for the Cognito domain
+  CallbackUrl:
+    Type: String
+    Description: Where Cognito redirects after login
+    Default: http://localhost:3000/callback
+
+Resources:
+  UserPool:
+    Type: AWS::Cognito::UserPool
+    Properties:
+      UsernameAttributes: [email]
+
+  Domain:
+    Type: AWS::Cognito::UserPoolDomain
+    Properties:
+      Domain: !Ref DomainPrefix
+      UserPoolId: !Ref UserPool
+
+  Google:
+    Type: AWS::Cognito::UserPoolIdentityProvider
+    Properties:
+      UserPoolId: !Ref UserPool
+      ProviderName: Google
+      ProviderType: Google
+      ProviderDetails:
+        client_id: !Ref GoogleClientId
+        client_secret: '{{resolve:secretsmanager:promise-verse/google:SecretString:client_secret}}'
+        authorize_scopes: openid email profile
+      AttributeMapping:
+        email: email
+        name: name
+
+  Client:
+    Type: AWS::Cognito::UserPoolClient
+    DependsOn: Google
+    Properties:
+      UserPoolId: !Ref UserPool
+      GenerateSecret: false
+      SupportedIdentityProviders: [Google]
+      AllowedOAuthFlowsUserPoolClient: true
+      AllowedOAuthFlows: [code]
+      AllowedOAuthScopes: [openid, email, profile]
+      CallbackURLs: [!Ref CallbackUrl]
+
+  PromiseVerseHttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      StageName: $default
+      CorsConfiguration:
+        AllowOrigins: ['https://joelkariyalil.github.io']
+        AllowHeaders: [Content-Type, Authorization]
+        AllowMethods: [GET, POST, DELETE, OPTIONS]
+        MaxAge: 300
+      Auth:
+        DefaultAuthorizer: Cognito
+        Authorizers:
+          Cognito:
+            IdentitySource: $request.header.Authorization
+            JwtConfiguration:
+              issuer: !Sub https://cognito-idp.${AWS::Region}.amazonaws.com/${UserPool}
+              audience: [!Ref Client]
+
+  PromiseVerseDynamodbTable:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      TableName: !Ref TABLENAME
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - { AttributeName: PK, AttributeType: S }
+        - { AttributeName: SK, AttributeType: S }
+      KeySchema:
+        - { AttributeName: PK, KeyType: HASH }
+        - { AttributeName: SK, KeyType: RANGE }
+      TimeToLiveSpecification:
+        AttributeName: expires_at
+        Enabled: true
+
+  PromiseVerseLambdaRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole
+      Policies:
+        - PolicyName: DynamoDBAccess
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action:
+                  - dynamodb:PutItem
+                  - dynamodb:UpdateItem
+                  - dynamodb:DeleteItem
+                  - dynamodb:GetItem
+                  - dynamodb:Query
+                Resource: !GetAtt PromiseVerseDynamodbTable.Arn
+
+  PromiseVerseLambda:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: ./bin/cmd-cv/artifact.zip
+      Runtime: provided.al2023
+      Handler: bootstrap
+      Architectures: [x86_64]
+      Role: !GetAtt PromiseVerseLambdaRole.Arn
+      Environment:
+        Variables:
+          ENV: !Ref ENV
+          TABLE_NAME: !Ref TABLENAME
+      Events:
+        Create:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref PromiseVerseHttpApi
+            Path: /create
+            Method: POST
+        Delete:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref PromiseVerseHttpApi
+            Path: /delete
+            Method: DELETE
+        Retrieve:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref PromiseVerseHttpApi
+            Path: /retrieve
+            Method: GET
+
+Outputs:
+  ApiUrl:
+    Value: !Sub https://${PromiseVerseHttpApi}.execute-api.${AWS::Region}.amazonaws.com
+  UserPoolId:
+    Value: !Ref UserPool
+  UserPoolClientId:
+    Value: !Ref Client
+  LoginDomain:
+    Value: !Sub https://${DomainPrefix}.auth.${AWS::Region}.amazoncognito.com
