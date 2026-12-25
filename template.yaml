@@ -18,6 +18,11 @@ Parameters:
     Description: Google OAuth client ID
     NoEcho: true
 
+  GoogleClientSecret:
+    Type: String
+    Description: Google OAuth client secret
+    NoEcho: true
+
   DomainPrefix:
     Type: String
     Description: Unique prefix for the Cognito domain
@@ -49,7 +54,7 @@ Resources:
       ProviderType: Google
       ProviderDetails:
         client_id: !Ref GoogleClientId
-        client_secret: '{{resolve:secretsmanager:promise-verse/google:SecretString:client_secret}}'
+        client_secret: !Ref GoogleClientSecret
         authorize_scopes: openid email profile
       AttributeMapping:
         email: email

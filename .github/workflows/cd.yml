@@ -74,6 +74,7 @@ jobs:
         env:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           DOMAIN_PREFIX: ${{ secrets.DOMAIN_PREFIX }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
 
       - name: Delete CloudFormation stack
         if: ${{ inputs.action == 'delete' }}
