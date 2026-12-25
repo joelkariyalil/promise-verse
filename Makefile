@@ -35,7 +35,8 @@ deploy:
 		--resolve-s3 \
 		--parameter-overrides \
 			GoogleClientId="$(GOOGLE_CLIENT_ID)" \
-			DomainPrefix="$(DOMAIN_PREFIX)"
+			DomainPrefix="$(DOMAIN_PREFIX)" \
+			GoogleClientSecret="${GOOGLE_CLIENT_SECRET}"
 
 update:
 	@echo "Updating"
