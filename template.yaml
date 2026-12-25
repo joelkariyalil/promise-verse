@@ -31,9 +31,15 @@ Parameters:
   CallbackUrl:
     Type: String
     Description: Where Cognito redirects after login
-    Default: https://joelkariyalil.github.io/callback
+    Default: https://joelkariyalil.github.io/
+
+  LogoutUrl:
+    Type: String
+    Description: Where Cognito redirects after logout
+    Default: https://joelkariyalil.github.io/
 
 Resources:
+
   UserPool:
     Type: AWS::Cognito::UserPool
     Properties:
@@ -62,45 +68,61 @@ Resources:
 
   Client:
     Type: AWS::Cognito::UserPoolClient
-    DependsOn: Google
+    DependsOn:
+      - Google
     Properties:
       UserPoolId: !Ref UserPool
       GenerateSecret: false
+
       SupportedIdentityProviders:
         - Google
+
       AllowedOAuthFlowsUserPoolClient: true
+
       AllowedOAuthFlows:
         - code
+
       AllowedOAuthScopes:
         - openid
         - email
         - profile
+
       CallbackURLs:
         - !Ref CallbackUrl
+
+      LogoutURLs:
+        - !Ref LogoutUrl
 
   PromiseVerseHttpApi:
     Type: AWS::Serverless::HttpApi
     Properties:
       StageName: $default
+
       CorsConfiguration:
         AllowOrigins:
           - https://joelkariyalil.github.io
+
         AllowHeaders:
           - Content-Type
           - Authorization
+
         AllowMethods:
           - GET
           - POST
           - DELETE
           - OPTIONS
+
         MaxAge: 300
+
       Auth:
         DefaultAuthorizer: Cognito
         Authorizers:
           Cognito:
             IdentitySource: $request.header.Authorization
             JwtConfiguration:
-              issuer: !Sub https://cognito-idp.${AWS::Region}.amazonaws.com/${UserPool}
+              issuer: !Sub
+                - https://cognito-idp.${AWS::Region}.amazonaws.com/${PoolId}
+                - PoolId: !Ref UserPool
               audience:
                 - !Ref Client
 
@@ -111,16 +133,19 @@ Resources:
     Properties:
       TableName: !Ref TABLENAME
       BillingMode: PAY_PER_REQUEST
+
       AttributeDefinitions:
         - AttributeName: PK
           AttributeType: S
         - AttributeName: SK
           AttributeType: S
+
       KeySchema:
         - AttributeName: PK
           KeyType: HASH
         - AttributeName: SK
           KeyType: RANGE
+
       TimeToLiveSpecification:
         AttributeName: expires_at
         Enabled: true
@@ -135,8 +160,10 @@ Resources:
             Principal:
               Service: lambda.amazonaws.com
             Action: sts:AssumeRole
+
       ManagedPolicyArns:
         - arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole
+
       Policies:
         - PolicyName: DynamoDBAccess
           PolicyDocument:
@@ -160,10 +187,12 @@ Resources:
       Architectures:
         - x86_64
       Role: !GetAtt PromiseVerseLambdaRole.Arn
+
       Environment:
         Variables:
           ENV: !Ref ENV
           TABLE_NAME: !Ref TABLENAME
+
       Events:
         Create:
           Type: HttpApi
@@ -171,12 +200,14 @@ Resources:
             ApiId: !Ref PromiseVerseHttpApi
             Path: /create
             Method: POST
+
         Delete:
           Type: HttpApi
           Properties:
             ApiId: !Ref PromiseVerseHttpApi
             Path: /delete
             Method: DELETE
+
         Retrieve:
           Type: HttpApi
           Properties:
@@ -185,14 +216,19 @@ Resources:
             Method: GET
 
 Outputs:
+
   ApiUrl:
+    Description: Promise Verse API endpoint
     Value: !Sub https://${PromiseVerseHttpApi}.execute-api.${AWS::Region}.amazonaws.com
 
   UserPoolId:
+    Description: Cognito User Pool ID
     Value: !Ref UserPool
 
   UserPoolClientId:
+    Description: Cognito App Client ID
     Value: !Ref Client
 
   LoginDomain:
+    Description: Cognito hosted login domain
     Value: !Sub https://${DomainPrefix}.auth.${AWS::Region}.amazoncognito.com
