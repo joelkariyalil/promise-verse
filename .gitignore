@@ -1,0 +1,10 @@
+.DS_Store
+
+# IDE
+.idea
+.vscode
+
+# Binary
+bin/
+
+.aws-sam/
