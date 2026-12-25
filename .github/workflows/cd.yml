@@ -1,4 +1,3 @@
-
 name: code-deployment
 
 on:
@@ -72,6 +71,9 @@ jobs:
       - name: Deploy
         if: ${{ inputs.action == 'deploy' }}
         run: make deploy
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          DOMAIN_PREFIX: ${{ secrets.DOMAIN_PREFIX }}
 
       - name: Delete CloudFormation stack
         if: ${{ inputs.action == 'delete' }}
