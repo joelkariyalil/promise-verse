@@ -2,12 +2,12 @@
 
 build-go:
 	@echo "Building service"
-	mkdir -p bin/cmd-cv
-	GOFLAGS=-buildvcs=false GOOS=linux GOARCH=amd64 go build -ldflags="-s -w" -o bin/cmd-cv/bootstrap ./cmd/
+	mkdir -p bin/
+	GOFLAGS=-buildvcs=false GOOS=linux GOARCH=amd64 go build -ldflags="-s -w" -o bin/bootstrap ./cmd/
 
 build-artifacts: build-go
 	@echo "Packing artifacts"
-	cd bin/cmd-cv && zip -j -FS artifact.zip bootstrap
+	cd bin/ && zip -j -FS artifact.zip bootstrap
 
 test:
 	@echo "Testing"
@@ -28,7 +28,7 @@ lint-fix:
 
 deploy:
 	sam deploy \
-		--stack-name cmd-cv \
+		--stack-name promise-verse \
 		--region us-west-2 \
 		--capabilities CAPABILITY_IAM \
 		--no-confirm-changeset
