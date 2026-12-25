@@ -1,0 +1,784 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promise Verse | Christmas Edition</title>
+
+<style>
+:root {
+  --bg: #071b19;
+  --panel: #102b27;
+  --panel2: #163831;
+  --green: #39a96b;
+  --bright: #70e09b;
+  --red: #e85d5d;
+  --gold: #ffd477;
+  --white: #fff8e9;
+  --muted: #a7c4b5;
+  --border: #346b50;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--white);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(#ffffff25 1px, transparent 1px),
+    radial-gradient(#ffffff16 1px, transparent 1px),
+    linear-gradient(180deg, #102c28, #071b19 75%);
+  background-size: 37px 37px, 71px 71px, 100% 100%;
+  background-position: 0 0, 20px 30px, 0 0;
+  font-family: "Courier New", monospace;
+  image-rendering: pixelated;
+  overflow-x: hidden;
+}
+
+/* Snowfall */
+
+.snow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.flake {
+  position: absolute;
+  top: -20px;
+  color: white;
+  font-size: 14px;
+  opacity: .7;
+  animation: snowfall linear infinite;
+}
+
+.flake:nth-child(1) { left: 8%; animation-duration: 12s; }
+.flake:nth-child(2) { left: 22%; animation-duration: 16s; animation-delay: 2s; }
+.flake:nth-child(3) { left: 43%; animation-duration: 13s; animation-delay: 4s; }
+.flake:nth-child(4) { left: 65%; animation-duration: 18s; animation-delay: 1s; }
+.flake:nth-child(5) { left: 82%; animation-duration: 14s; animation-delay: 3s; }
+.flake:nth-child(6) { left: 95%; animation-duration: 20s; animation-delay: 5s; }
+
+@keyframes snowfall {
+  0% { transform: translateY(-20px) translateX(0); }
+  100% { transform: translateY(110vh) translateX(35px); }
+}
+
+main {
+  position: relative;
+  z-index: 1;
+  width: min(900px, 92%);
+  margin: auto;
+  padding: 35px 0;
+}
+
+/* Header */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.header-tag {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* Hero */
+
+.hero {
+  text-align: center;
+  margin: 65px 0 35px;
+}
+
+.pixel-tree {
+  font-size: 57px;
+  line-height: 1.4;
+  filter: drop-shadow(0 0 12px #42c77a55);
+  animation: tree-glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes tree-glow {
+  from { filter: drop-shadow(0 0 5px #42c77a55); }
+  to { filter: drop-shadow(0 0 18px #42c77aaa); }
+}
+
+.hero small {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(35px, 7vw, 65px);
+  line-height: 1.2;
+  margin: 18px 0;
+  font-weight: 900;
+  text-shadow: 4px 4px #07110e;
+}
+
+h1 span {
+  color: var(--red);
+  text-shadow: 3px 3px #742d36;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Panels */
+
+.panel {
+  background: var(--panel);
+  border: 3px solid var(--border);
+  border-radius: 3px;
+  padding: 30px;
+  box-shadow: 6px 6px 0 #04110e;
+}
+
+.login {
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+}
+
+.login-icon {
+  font-size: 35px;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+h2 {
+  font-size: 19px;
+  color: var(--gold);
+  line-height: 1.5;
+}
+
+/* Buttons */
+
+button {
+  cursor: pointer;
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+  border: 2px solid transparent;
+  border-radius: 2px;
+  padding: 15px 20px;
+  font-size: 13px;
+  transition: .15s;
+}
+
+button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 #0008;
+}
+
+button:active {
+  transform: translate(0, 0);
+  box-shadow: none;
+}
+
+button:disabled {
+  opacity: .55;
+  cursor: wait;
+}
+
+.google {
+  width: 100%;
+  margin-top: 20px;
+  background: var(--gold);
+  color: #253021;
+  border-color: #b98c3f;
+}
+
+.google b {
+  font-size: 19px;
+  margin-right: 10px;
+  color: #4285f4;
+}
+
+.secondary {
+  background: var(--panel2);
+  border: 2px solid var(--green);
+  color: var(--white);
+}
+
+/* Verses */
+
+.verses {
+  display: none;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.verse {
+  min-height: 230px;
+  padding: 28px;
+}
+
+.verse.promise {
+  border-color: var(--gold);
+}
+
+.verse.command {
+  border-color: var(--red);
+}
+
+.label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.command .label {
+  color: #ff8585;
+}
+
+.verse p {
+  font-size: 20px;
+  line-height: 1.7;
+  margin-top: 30px;
+  overflow-wrap: anywhere;
+}
+
+/* Status */
+
+#status {
+  text-align: center;
+  color: var(--muted);
+  margin: 25px 0;
+  font: 12px/1.8 "Courier New", monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+#status.error {
+  color: #ff8585;
+}
+
+.actions {
+  display: none;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Footer */
+
+footer {
+  text-align: center;
+  margin-top: 65px;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 2px;
+  line-height: 2;
+}
+
+/* Mobile */
+
+@media(max-width:650px) {
+  .verses {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    margin-top: 45px;
+  }
+
+  .panel {
+    padding: 23px;
+  }
+
+  header {
+    align-items: flex-start;
+  }
+
+  .header-tag {
+    text-align: right;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="snow" aria-hidden="true">
+  <div class="flake">❄</div>
+  <div class="flake">✦</div>
+  <div class="flake">❄</div>
+  <div class="flake">✧</div>
+  <div class="flake">❄</div>
+  <div class="flake">✦</div>
+</div>
+
+<main>
+
+<header>
+  <div class="logo">✧ PROMISE VERSE</div>
+  <div class="header-tag">🎄 CHRISTMAS EDITION</div>
+</header>
+
+<section class="hero">
+
+  <div class="pixel-tree" aria-hidden="true">🎄</div>
+
+  <small>✦ Pause · Reflect · Begin ✦</small>
+
+  <h1>
+    Words to <span>guide</span><br>
+    your day.
+  </h1>
+
+  <p class="subtitle">
+    A promise to hold close.<br>
+    A command to carry into the world.
+  </p>
+
+</section>
+
+<section id="login" class="panel login">
+
+  <div class="login-icon">✧</div>
+
+  <h2>Welcome to Promise Verse</h2>
+
+  <p class="subtitle">
+    A little Christmas magic.<br>
+    A little wisdom for every day.
+  </p>
+
+  <button id="loginButton" class="google" onclick="signIn()">
+    <b>G</b> Continue with Google
+  </button>
+
+  <p class="subtitle" style="font-size:11px;margin-top:20px">
+    Secure authentication powered by Amazon Cognito.
+  </p>
+
+</section>
+
+<div id="status" role="status" aria-live="polite">
+  Your personal verses await. ✦
+</div>
+
+<section id="verses" class="verses">
+
+  <article class="panel verse promise">
+
+    <div class="label">✦ A promise for you</div>
+
+    <p id="promise"></p>
+
+  </article>
+
+  <article class="panel verse command">
+
+    <div class="label">❄ A command for today</div>
+
+    <p id="command"></p>
+
+  </article>
+
+</section>
+
+<div id="actions" class="actions">
+
+  <button class="secondary" onclick="loadVerses()">
+    ↻ Refresh
+  </button>
+
+  <button class="secondary" onclick="logout()">
+    Sign out
+  </button>
+
+</div>
+
+<footer>
+  ✧ &nbsp; PROMISE VERSE &nbsp; ✧
+  <p>Made for the moments that matter. Merry Christmas!</p>
+</footer>
+
+<script>
+
+const CONFIG = {
+  domain: "https://promise-verse-auth-2026.auth.us-west-2.amazoncognito.com",
+  clientId: "ngd1ght7noat1c2hs23orsmp0",
+  redirectUri: "https://joelkariyalil.github.io/",
+  api: "https://j0xubjidn7.execute-api.us-west-2.amazonaws.com/retrieve"
+};
+
+const $ = id => document.getElementById(id);
+
+function status(message, isError = false) {
+  $("status").textContent = message;
+  $("status").classList.toggle("error", isError);
+}
+
+function randomString() {
+  const bytes = crypto.getRandomValues(new Uint8Array(64));
+
+  return btoa(String.fromCharCode(...bytes))
+    .replace(/\+/g, "-")
+    .replace(/\//g, "_")
+    .replace(/=/g, "");
+}
+
+async function signIn() {
+
+  const button = $("loginButton");
+
+  button.disabled = true;
+  status("Preparing your secure sign-in...");
+
+  try {
+
+    const verifier = randomString();
+    const state = randomString();
+
+    sessionStorage.setItem("verifier", verifier);
+    sessionStorage.setItem("state", state);
+
+    const digest = await crypto.subtle.digest(
+      "SHA-256",
+      new TextEncoder().encode(verifier)
+    );
+
+    const challenge = btoa(
+      String.fromCharCode(...new Uint8Array(digest))
+    )
+      .replace(/\+/g, "-")
+      .replace(/\//g, "_")
+      .replace(/=/g, "");
+
+    const params = new URLSearchParams({
+      identity_provider: "Google",
+      response_type: "code",
+      client_id: CONFIG.clientId,
+      redirect_uri: CONFIG.redirectUri,
+      scope: "openid email profile",
+      state,
+      code_challenge_method: "S256",
+      code_challenge: challenge
+    });
+
+    location.href =
+      CONFIG.domain + "/oauth2/authorize?" + params;
+
+  } catch (error) {
+
+    button.disabled = false;
+    status("Sign-in error: " + error.message, true);
+
+  }
+}
+
+async function handleCallback() {
+
+  const params = new URLSearchParams(location.search);
+  const code = params.get("code");
+
+  if (params.has("error")) {
+
+    status(
+      "Login failed: " +
+      (params.get("error_description") || params.get("error")),
+      true
+    );
+
+    return;
+  }
+
+  if (!code) return;
+
+  const state = params.get("state");
+  const expectedState = sessionStorage.getItem("state");
+  const verifier = sessionStorage.getItem("verifier");
+
+  sessionStorage.removeItem("state");
+  sessionStorage.removeItem("verifier");
+
+  if (!state || state !== expectedState || !verifier) {
+
+    status("Invalid login session. Please try signing in again.", true);
+    return;
+
+  }
+
+  status("Completing secure sign-in...");
+
+  try {
+
+    const response = await fetch(CONFIG.domain + "/oauth2/token", {
+
+      method: "POST",
+
+      headers: {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+
+      body: new URLSearchParams({
+        grant_type: "authorization_code",
+        client_id: CONFIG.clientId,
+        code,
+        redirect_uri: CONFIG.redirectUri,
+        code_verifier: verifier
+      })
+
+    });
+
+    const tokens = await response.json();
+
+    if (!response.ok) {
+      throw new Error(
+        tokens.error_description ||
+        tokens.error ||
+        "HTTP " + response.status
+      );
+    }
+
+    if (!tokens.id_token) {
+      throw new Error("The authentication server did not return an ID token.");
+    }
+
+    sessionStorage.setItem("id_token", tokens.id_token);
+
+    history.replaceState({}, "", CONFIG.redirectUri);
+
+    await loadVerses();
+
+  } catch (error) {
+
+    status("Authentication failed: " + error.message, true);
+
+  }
+
+}
+
+function findField(data, names) {
+
+  if (!data || typeof data !== "object") return "";
+
+  for (const name of names) {
+
+    if (typeof data[name] === "string" && data[name]) {
+      return data[name];
+    }
+
+  }
+
+  for (const value of Object.values(data)) {
+
+    if (value && typeof value === "object") {
+
+      const result = findField(value, names);
+
+      if (result) return result;
+
+    }
+
+  }
+
+  return "";
+
+}
+
+async function readResponse(response) {
+
+  const text = await response.text();
+
+  let data;
+
+  try {
+
+    data = text ? JSON.parse(text) : {};
+
+  } catch {
+
+    throw new Error(
+      "The server returned an invalid response. HTTP " +
+      response.status + ". Check your API response format."
+    );
+
+  }
+
+  return data;
+
+}
+
+async function loadVerses() {
+
+  const token = sessionStorage.getItem("id_token");
+
+  if (!token) {
+
+    $("login").classList.remove("hidden");
+    $("verses").style.display = "none";
+    $("actions").style.display = "none";
+
+    status("Please sign in to discover your verses.");
+
+    return;
+
+  }
+
+  const refreshButton = $("actions").querySelector("button");
+
+  refreshButton.disabled = true;
+
+  status("❄ Discovering your personal verses...");
+
+  try {
+
+    const response = await fetch(CONFIG.api, {
+
+      method: "GET",
+
+      headers: {
+        "Authorization": "Bearer " + token,
+        "Accept": "application/json"
+      }
+
+    });
+
+    const data = await readResponse(response);
+
+    if (!response.ok) {
+
+      throw new Error(
+        data.message ||
+        data.error ||
+        "API returned HTTP " + response.status
+      );
+
+    }
+
+    const promise = findField(data, [
+      "promise",
+      "Promise",
+      "promiseVerse",
+      "PromiseVerse"
+    ]);
+
+    const command = findField(data, [
+      "command",
+      "Command",
+      "commandVerse",
+      "CommandVerse"
+    ]);
+
+    if (!promise || !command) {
+
+      throw new Error(
+        "API responded, but promise/command fields weren't found. " +
+        "Please check the API response structure."
+      );
+
+    }
+
+    $("promise").textContent = promise;
+    $("command").textContent = command;
+
+    $("login").classList.add("hidden");
+
+    $("verses").style.display = "grid";
+    $("actions").style.display = "flex";
+
+    status("✦ Your personal verses are ready. Merry Christmas!");
+
+  } catch (error) {
+
+    status(
+      "Couldn't retrieve your verses: " + error.message,
+      true
+    );
+
+    if (
+      error.message.includes("401") ||
+      error.message.includes("403")
+    ) {
+
+      sessionStorage.removeItem("id_token");
+
+      $("login").classList.remove("hidden");
+      $("verses").style.display = "none";
+      $("actions").style.display = "none";
+
+    }
+
+  } finally {
+
+    refreshButton.disabled = false;
+
+  }
+
+}
+
+function logout() {
+
+  sessionStorage.removeItem("id_token");
+
+  const params = new URLSearchParams({
+
+    client_id: CONFIG.clientId,
+    logout_uri: CONFIG.redirectUri
+
+  });
+
+  location.href = CONFIG.domain + "/logout?" + params;
+
+}
+
+(async function init() {
+
+  if (
+    location.search.includes("code=") ||
+    location.search.includes("error=")
+  ) {
+
+    await handleCallback();
+    return;
+
+  }
+
+  if (sessionStorage.getItem("id_token")) {
+
+    $("login").classList.add("hidden");
+
+    await loadVerses();
+
+  }
+
+})();
+
+</script>
+
+</main>
+</body>
+</html>
