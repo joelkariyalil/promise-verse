@@ -1,23 +1,17 @@
-
+<!-- AI Generated! Neither Optimized, Nor Verified. It just looks nice :nervous-smile -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Promise Verse | Christmas Edition</title>
+<title>Promise Verse | Christmas edition</title>
 
 <style>
 :root {
-  --bg: #071b19;
-  --panel: #102b27;
-  --panel2: #163831;
-  --green: #39a96b;
-  --bright: #70e09b;
-  --red: #e85d5d;
-  --gold: #ffd477;
-  --white: #fff8e9;
-  --muted: #a7c4b5;
-  --border: #346b50;
+  --black: #000;
+  --white: #fff;
+  --blue: #4aa3ff;
+  --orange: #ff9a1f;
 }
 
 * {
@@ -28,19 +22,13 @@ body {
   margin: 0;
   min-height: 100vh;
   color: var(--white);
-  background-color: var(--bg);
-  background-image:
-    radial-gradient(#ffffff25 1px, transparent 1px),
-    radial-gradient(#ffffff16 1px, transparent 1px),
-    linear-gradient(180deg, #102c28, #071b19 75%);
-  background-size: 37px 37px, 71px 71px, 100% 100%;
-  background-position: 0 0, 20px 30px, 0 0;
-  font-family: "Courier New", monospace;
+  background: var(--black);
+  font-family: "Courier New", Courier, monospace;
   image-rendering: pixelated;
   overflow-x: hidden;
 }
 
-/* Snowfall */
+/* Snowfall: square white pixels */
 
 .snow {
   position: fixed;
@@ -53,22 +41,25 @@ body {
 .flake {
   position: absolute;
   top: -20px;
-  color: white;
-  font-size: 14px;
-  opacity: .7;
-  animation: snowfall linear infinite;
+  width: 6px;
+  height: 6px;
+  background: var(--white);
+  opacity: .8;
+  animation: snowfall steps(24) infinite;
 }
 
-.flake:nth-child(1) { left: 8%; animation-duration: 12s; }
+.flake:nth-child(1) { left: 8%;  animation-duration: 12s; }
 .flake:nth-child(2) { left: 22%; animation-duration: 16s; animation-delay: 2s; }
 .flake:nth-child(3) { left: 43%; animation-duration: 13s; animation-delay: 4s; }
 .flake:nth-child(4) { left: 65%; animation-duration: 18s; animation-delay: 1s; }
 .flake:nth-child(5) { left: 82%; animation-duration: 14s; animation-delay: 3s; }
 .flake:nth-child(6) { left: 95%; animation-duration: 20s; animation-delay: 5s; }
+.flake:nth-child(7) { left: 33%; animation-duration: 17s; animation-delay: 7s; }
+.flake:nth-child(8) { left: 74%; animation-duration: 15s; animation-delay: 6s; }
 
 @keyframes snowfall {
-  0% { transform: translateY(-20px) translateX(0); }
-  100% { transform: translateY(110vh) translateX(35px); }
+  0%   { transform: translate(0, -20px); }
+  100% { transform: translate(36px, 110vh); }
 }
 
 main {
@@ -89,176 +80,123 @@ header {
 }
 
 .logo {
-  color: var(--gold);
+  color: var(--blue);
   font-size: 14px;
   font-weight: bold;
-  letter-spacing: 2px;
+  letter-spacing: 3px;
 }
 
 .header-tag {
-  color: var(--muted);
   font-size: 10px;
   letter-spacing: 2px;
 }
 
-/* Hero */
+/* Hero: just the flame */
 
 .hero {
   text-align: center;
-  margin: 65px 0 35px;
+  margin: 60px 0 10px;
 }
 
-.pixel-tree {
-  font-size: 57px;
-  line-height: 1.4;
-  filter: drop-shadow(0 0 12px #42c77a55);
-  animation: tree-glow 2s ease-in-out infinite alternate;
+#flame {
+  display: block;
+  margin: 0 auto;
+  height: min(66vh, 680px);
+  width: auto;
+  max-width: 100%;
+  aspect-ratio: 64 / 72;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }
 
-@keyframes tree-glow {
-  from { filter: drop-shadow(0 0 5px #42c77a55); }
-  to { filter: drop-shadow(0 0 18px #42c77aaa); }
-}
-
-.hero small {
-  color: var(--gold);
-  letter-spacing: 3px;
-  font-size: 11px;
-  text-transform: uppercase;
-}
-
-h1 {
-  font-size: clamp(35px, 7vw, 65px);
-  line-height: 1.2;
-  margin: 18px 0;
-  font-weight: 900;
-  text-shadow: 4px 4px #07110e;
-}
-
-h1 span {
-  color: var(--red);
-  text-shadow: 3px 3px #742d36;
-}
-
-.subtitle {
-  color: var(--muted);
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-/* Panels */
-
-.panel {
-  background: var(--panel);
-  border: 3px solid var(--border);
-  border-radius: 3px;
-  padding: 30px;
-  box-shadow: 6px 6px 0 #04110e;
-}
+/* Login: no card, just the button */
 
 .login {
-  max-width: 500px;
-  margin: auto;
+  position: fixed;
+  left: 50%;
+  bottom: 40px;
+  transform: translateX(-50%);
+  z-index: 2;
   text-align: center;
-}
-
-.login-icon {
-  font-size: 35px;
-  color: var(--gold);
-  margin-bottom: 12px;
-}
-
-h2 {
-  font-size: 19px;
-  color: var(--gold);
-  line-height: 1.5;
 }
 
 /* Buttons */
 
 button {
   cursor: pointer;
-  font-family: "Courier New", monospace;
+  font-family: "Courier New", Courier, monospace;
   font-weight: bold;
-  border: 2px solid transparent;
-  border-radius: 2px;
-  padding: 15px 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: 3px solid var(--blue);
+  border-radius: 0;
+  padding: 14px 20px;
   font-size: 13px;
-  transition: .15s;
+  background: var(--blue);
+  color: var(--black);
 }
 
 button:hover {
-  transform: translate(-2px, -2px);
-  box-shadow: 4px 4px 0 #0008;
+  background: var(--black);
+  color: var(--blue);
 }
 
 button:active {
-  transform: translate(0, 0);
-  box-shadow: none;
+  transform: translate(2px, 2px);
+}
+
+button:focus-visible {
+  outline: 3px dashed var(--white);
+  outline-offset: 4px;
 }
 
 button:disabled {
-  opacity: .55;
+  opacity: .5;
   cursor: wait;
 }
 
 .google {
-  width: 100%;
-  margin-top: 20px;
-  background: var(--gold);
-  color: #253021;
-  border-color: #b98c3f;
+  padding: 8px 14px;
+  font-size: 11px;
+  border-width: 2px;
 }
 
 .google b {
-  font-size: 19px;
-  margin-right: 10px;
-  color: #4285f4;
+  font-size: 13px;
+  margin-right: 6px;
 }
 
 .secondary {
-  background: var(--panel2);
-  border: 2px solid var(--green);
+  background: transparent;
+  border-color: var(--white);
   color: var(--white);
 }
 
-/* Verses */
+.secondary:hover {
+  background: var(--white);
+  color: var(--black);
+}
+
+/* Verses: plain text blocks, no boxes */
 
 .verses {
   display: none;
   grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
-
-.verse {
-  min-height: 230px;
-  padding: 28px;
-}
-
-.verse.promise {
-  border-color: var(--gold);
-}
-
-.verse.command {
-  border-color: var(--red);
+  gap: 40px;
+  margin-top: 10px;
 }
 
 .label {
+  color: var(--blue);
   font-size: 11px;
   letter-spacing: 2px;
   text-transform: uppercase;
-  color: var(--gold);
-}
-
-.command .label {
-  color: #ff8585;
 }
 
 .verse p {
   font-size: 20px;
   line-height: 1.7;
-  margin-top: 30px;
+  margin-top: 16px;
   overflow-wrap: anywhere;
 }
 
@@ -266,22 +204,25 @@ button:disabled {
 
 #status {
   text-align: center;
-  color: var(--muted);
-  margin: 25px 0;
-  font: 12px/1.8 "Courier New", monospace;
+  margin: 24px auto;
+  font: 12px/1.8 "Courier New", Courier, monospace;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
 
+#status:empty {
+  display: none;
+}
+
 #status.error {
-  color: #ff8585;
+  color: var(--orange);
 }
 
 .actions {
   display: none;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 16px;
   margin: 25px;
 }
 
@@ -293,106 +234,72 @@ button:disabled {
 
 footer {
   text-align: center;
-  margin-top: 65px;
-  color: var(--muted);
+  margin-top: 60px;
   font-size: 10px;
   letter-spacing: 2px;
   line-height: 2;
+  opacity: .6;
 }
 
 /* Mobile */
 
-@media(max-width:650px) {
+@media (max-width: 650px) {
   .verses {
     grid-template-columns: 1fr;
+    gap: 28px;
   }
 
   .hero {
-    margin-top: 45px;
-  }
-
-  .panel {
-    padding: 23px;
-  }
-
-  header {
-    align-items: flex-start;
-  }
-
-  .header-tag {
-    text-align: right;
+    margin-top: 40px;
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .flake { animation: none; }
+}
 </style>
 </head>
 
 <body>
 
 <div class="snow" aria-hidden="true">
-  <div class="flake">❄</div>
-  <div class="flake">✦</div>
-  <div class="flake">❄</div>
-  <div class="flake">✧</div>
-  <div class="flake">❄</div>
-  <div class="flake">✦</div>
+  <div class="flake"></div>
+  <div class="flake"></div>
+  <div class="flake"></div>
+  <div class="flake"></div>
+  <div class="flake"></div>
+  <div class="flake"></div>
+  <div class="flake"></div>
+  <div class="flake"></div>
 </div>
 
 <main>
 
 <header>
-  <div class="logo">✧ PROMISE VERSE</div>
-  <div class="header-tag">🎄 CHRISTMAS EDITION</div>
+  <div class="logo">PROMISE VERSE</div>
 </header>
 
 <section class="hero">
 
-  <div class="pixel-tree" aria-hidden="true">🎄</div>
+  <canvas id="flame" width="64" height="72" role="img" aria-label="Animated pixel art campfire"></canvas>
 
-  <small>✦ Pause · Reflect · Begin ✦</small>
-
-  <h1>
-    Words to <span>guide</span><br>
-    your day.
-  </h1>
-
-  <p class="subtitle">
-    A promise to hold close.<br>
-    A command to carry into the world.
-  </p>
 
 </section>
 
-<section id="login" class="panel login">
-
-  <div class="login-icon">✧</div>
-
-  <h2>Welcome to Promise Verse</h2>
-
-  <p class="subtitle">
-    A little Christmas magic.<br>
-    A little wisdom for every day.
-  </p>
-
+<div id="login" class="login">
   <button id="loginButton" class="google" onclick="signIn()">
-    <b>G</b> Continue with Google
+    <b>G</b> Sign in with Google
   </button>
-
-  <p class="subtitle" style="font-size:11px;margin-top:20px">
-    Secure authentication powered by Amazon Cognito.
-  </p>
-
-</section>
-
-<div id="status" role="status" aria-live="polite">
-  Your personal verses await. ✦
 </div>
+
+
+<div id="status" role="status" aria-live="polite"></div>
 
 <section id="verses" class="verses">
 
   <article class="panel verse promise">
 
-    <div class="label">✦ A promise for you</div>
+    <div class="label">A promise for you</div>
 
     <p id="promise"></p>
 
@@ -400,7 +307,7 @@ footer {
 
   <article class="panel verse command">
 
-    <div class="label">❄ A command for today</div>
+    <div class="label">A command for today</div>
 
     <p id="command"></p>
 
@@ -411,7 +318,7 @@ footer {
 <div id="actions" class="actions">
 
   <button class="secondary" onclick="loadVerses()">
-    ↻ Refresh
+    &#8635; Refresh
   </button>
 
   <button class="secondary" onclick="logout()">
@@ -420,12 +327,131 @@ footer {
 
 </div>
 
-<footer>
-  ✧ &nbsp; PROMISE VERSE &nbsp; ✧
-  <p>Made for the moments that matter. Merry Christmas!</p>
-</footer>
+<footer>MERRY CHRISTMAS</footer>
 
 <script>
+
+/* ---------- Pixel art flame (64x72, Doom-fire style heat simulation) ---------- */
+
+const W = 64, H = 72, CX = 31.5, MAXHEAT = 36, SRC_ROW = H - 8;
+let heat = new Float32Array(W * H);
+let next = new Float32Array(W * H);
+let tick = 0;
+
+function stepFire() {
+  tick++;
+  /* Fuel bed: hot in the middle, flickering toward the edges */
+  for (let x = 0; x < W; x++) {
+    const d = Math.abs(x - CX);
+    const falloff = Math.max(0, 1 - d / 15);
+    heat[SRC_ROW * W + x] = MAXHEAT * falloff * (0.8 + Math.random() * 0.2);
+  }
+  /* Rise: blur the cells below (coherent tongues), gentle S-shaped sway,
+     random cooling, and extra cooling toward the edges so it tapers */
+  for (let y = 0; y < SRC_ROW; y++) {
+    const sway = Math.sin(tick * 0.12 + y * 0.11) * 0.45;
+    const frac = (SRC_ROW - y) / SRC_ROW;
+    const row = (y + 1) * W;
+    for (let x = 0; x < W; x++) {
+      const sx = x + sway;
+      const x0 = Math.max(0, Math.min(W - 1, Math.floor(sx)));
+      const x1 = Math.min(W - 1, x0 + 1);
+      const f = sx - Math.floor(sx);
+      const below = heat[row + x0] * (1 - f) + heat[row + x1] * f;
+      const left = heat[row + Math.max(0, x - 1)];
+      const right = heat[row + Math.min(W - 1, x + 1)];
+      const avg = (left + 2 * below + right) / 4;
+      const d = Math.abs(x - CX);
+      const cool = 0.13 + Math.random() * 0.27 + d * 0.03 * frac * 3;
+      next[y * W + x] = Math.max(0, avg - cool);
+    }
+  }
+  for (let x = 0; x < W; x++) next[SRC_ROW * W + x] = heat[SRC_ROW * W + x];
+  [heat, next] = [next, heat];
+}
+
+function heatToColor(h) {
+  if (h >= 20) return "#ffd23f";   // yellow core
+  if (h >= 11) return "#ff9a1f";   // orange body
+  if (h >= 4)  return "#e8353b";   // red edges
+  return null;
+}
+
+(function startFire() {
+
+  const canvas = document.getElementById("flame");
+  const ctx = canvas.getContext("2d");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const sparks = [];
+
+  function drawLogs() {
+    /* Two stacked logs, narrower than the flame base */
+    ctx.fillStyle = "#8a5a2b";
+    ctx.fillRect(18, 65, 28, 3);          // upper log
+    ctx.fillRect(14, 68, 36, 4);          // lower log
+    ctx.fillStyle = "#5a3a1a";            // darker end caps
+    ctx.fillRect(18, 65, 2, 3); ctx.fillRect(44, 65, 2, 3);
+    ctx.fillRect(14, 68, 2, 4); ctx.fillRect(48, 68, 2, 4);
+
+    /* Glowing embers flickering on the logs */
+    for (let x = 20; x < 44; x++) {
+      if (Math.random() < 0.12) {
+        ctx.fillStyle = Math.random() < 0.5 ? "#ff9a1f" : "#e8353b";
+        ctx.fillRect(x, 65 + ((Math.random() * 3) | 0), 1, 1);
+      }
+    }
+  }
+
+  function drawSparks() {
+    if (!reduceMotion && sparks.length < 10 && Math.random() < 0.3) {
+      sparks.push({
+        x: CX + (Math.random() - 0.5) * 14,
+        y: SRC_ROW - 12,
+        vx: (Math.random() - 0.5) * 0.5,
+        vy: -(0.5 + Math.random() * 0.7),
+        life: 30 + ((Math.random() * 30) | 0),
+        hot: Math.random() < 0.5
+      });
+    }
+
+    for (let i = sparks.length - 1; i >= 0; i--) {
+      const s = sparks[i];
+      s.x += s.vx + (Math.random() - 0.5) * 0.4;
+      s.y += s.vy;
+      s.life--;
+      if (s.life <= 0 || s.y < 0) { sparks.splice(i, 1); continue; }
+      ctx.fillStyle = s.life < 10 ? "#e8353b" : (s.hot ? "#ffd23f" : "#ff9a1f");
+      ctx.fillRect(Math.round(s.x), Math.round(s.y), 2, 2);
+    }
+  }
+
+  function frame() {
+    stepFire();
+    ctx.clearRect(0, 0, W, H);
+
+    for (let y = 0; y < SRC_ROW + 1; y++) {
+      for (let x = 0; x < W; x++) {
+        const color = heatToColor(heat[y * W + x]);
+        if (color) {
+          ctx.fillStyle = color;
+          ctx.fillRect(x, y, 1, 1);
+        }
+      }
+    }
+
+    drawLogs();
+    drawSparks();
+  }
+
+  for (let i = 0; i < 100; i++) stepFire();   // warm up so the first frame is a full flame
+  frame();
+
+  if (!reduceMotion) setInterval(frame, 80);  // ~12 fps for a chunky retro feel
+
+})();
+
+/* ---------- Config (unchanged) ---------- */
 
 const CONFIG = {
   domain: "https://promise-verse-auth-2026.auth.us-west-2.amazoncognito.com",
@@ -652,7 +678,7 @@ async function loadVerses() {
 
   refreshButton.disabled = true;
 
-  status("❄ Discovering your personal verses...");
+  status("* Discovering your personal verses...");
 
   try {
 
@@ -710,7 +736,7 @@ async function loadVerses() {
     $("verses").style.display = "grid";
     $("actions").style.display = "flex";
 
-    status("✦ Your personal verses are ready. Merry Christmas!");
+    status("+ Your personal verses are ready. Merry Christmas!");
 
   } catch (error) {
 
