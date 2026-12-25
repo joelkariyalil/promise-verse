@@ -32,7 +32,10 @@ deploy:
 		--region us-west-2 \
 		--capabilities CAPABILITY_IAM \
 		--no-confirm-changeset \
-		--resolve-s3
+		--resolve-s3 \
+		--parameter-overrides \
+			GoogleClientId="$(GOOGLE_CLIENT_ID)" \
+			DomainPrefix="$(DOMAIN_PREFIX)"
 
 update:
 	@echo "Updating"
