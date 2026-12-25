@@ -3,7 +3,7 @@
 build-go:
 	@echo "Building service"
 	mkdir -p bin/
-	GOFLAGS=-buildvcs=false GOOS=linux GOARCH=amd64 go build -ldflags="-s -w" -o bin/bootstrap ./cmd/
+	GOFLAGS=-buildvcs=true GOOS=linux GOARCH=amd64 go build -ldflags="-s -w" -o bin/bootstrap ./cmd/
 
 build-artifacts: build-go
 	@echo "Packing artifacts"
@@ -31,7 +31,8 @@ deploy:
 		--stack-name promise-verse \
 		--region us-west-2 \
 		--capabilities CAPABILITY_IAM \
-		--no-confirm-changeset
+		--no-confirm-changeset \
+		--resolve-s3
 
 update:
 	@echo "Updating"
