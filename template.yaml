@@ -124,7 +124,7 @@ Resources:
   PromiseVerseLambda:
     Type: AWS::Serverless::Function
     Properties:
-      CodeUri: ./bin/cmd-cv/artifact.zip
+      CodeUri: ./bin/artifact.zip
       Runtime: provided.al2023
       Handler: bootstrap
       Architectures: [x86_64]

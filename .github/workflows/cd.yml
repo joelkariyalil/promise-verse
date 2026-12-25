@@ -77,12 +77,12 @@ jobs:
         if: ${{ inputs.action == 'delete' }}
         run: |
           aws cloudformation delete-stack \
-            --stack-name cmd-cv \
+            --stack-name promise-verse \
             --region us-west-2
 
       - name: Wait for stack deletion
         if: ${{ inputs.action == 'delete' }}
         run: |
           aws cloudformation wait stack-delete-complete \
-            --stack-name cmd-cv \
+            --stack-name promise-verse \
             --region us-west-2
