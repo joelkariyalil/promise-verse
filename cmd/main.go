@@ -34,7 +34,7 @@ var (
 func init() {
 	ctx := context.Background()
 
-	tableName := os.Getenv("DYNAMODB_TABLE_NAME")
+	tableName := os.Getenv("TABLE_NAME")
 	if tableName == "" {
 		panic("DYNAMODB_TABLE_NAME environment variable is not set")
 	}
